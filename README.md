@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/brand/iamAn95_app-icon.svg" width="88" height="88" alt="iamAn95">
-
 # iamAn95 Toolkit
 
 **Giám sát, tối ưu, bảo trì Windows và cài đặt phần mềm trong một công cụ.**
