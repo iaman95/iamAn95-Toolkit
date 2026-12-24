@@ -3,7 +3,7 @@
 # iamAn95 Toolkit
 
 
-**Giám sát, tối ưu, bảo trì Windows và cài đặt phần mềm trong một công cụ.**
+**Bộ công cụ giúp mọi người sử dụng Windows dễ dàng, thuận tiện và hiệu quả hơn.**
 
 <p>
   <img alt="Windows 10 | 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-5E9F2A?style=flat-square&labelColor=0B1118">&nbsp;&nbsp;
