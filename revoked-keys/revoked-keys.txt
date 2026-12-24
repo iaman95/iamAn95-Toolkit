@@ -1,7 +1,0 @@
-iamAn95 Toolkit revoked keys
-format: 2
-sequence: 1
-issued: 2026-12-14T13:02:00Z
-signed-by: activation-main
-KEY-222584534
-signature: d3+bwwYL3j1ognW/ti6q7UNfQcMueWiEgfxNcwIGJCxH6ER1BkEc3U5jWaeAKLBA+mFGw+1qJeQRDXvDN2ktYQ==
